@@ -14,7 +14,7 @@ source "${ZYNTHIAN_DIR:-/zynthian}/zynthian-packages/zynpackage_lib.sh"
 PACKAGE_TYPE="lv2_widget"
 GITHUB="dmtry3/luftikus.zyngui"
 # Release tag (vX.Y.Z), or empty: no release yet, install the last commit of the default branch
-VERSION=""
+VERSION="v0.1.0"
 BUNDLE="luftikus.zyngui.lv2"
 
 zynpackage_main "$@"
