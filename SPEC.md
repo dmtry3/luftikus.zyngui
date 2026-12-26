@@ -15,3 +15,5 @@
 
 ## Open questions / release checklist
 - [ ] Capture fresh 800×480 screenshot on Zynthian (`zyn_device.sh shot` → `zyn_device.sh package . <png>`) into `package/Art/zui_control_widget_luftikus.png`.
+
+- **zynthian-packages PR**: https://github.com/zynthian/zynthian-packages/pull/36
